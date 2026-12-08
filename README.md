@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/2196-create-binary-tree-from-descriptions) |
+| [2256-minimum-average-difference](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2966-divide-array-into-arrays-with-max-difference](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/2966-divide-array-into-arrays-with-max-difference) |
 | [3446-sort-matrix-by-diagonals](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3446-sort-matrix-by-diagonals) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1094-car-pooling](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/1109-corporate-flight-bookings) |
+| [2256-minimum-average-difference](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/2256-minimum-average-difference) |
 | [3904-smallest-stable-index-ii](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3904-smallest-stable-index-ii) |
 ## Backtracking
 |  |
