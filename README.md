@@ -326,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0626-exchange-seats](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0626-exchange-seats) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/1741-find-total-time-spent-by-each-employee) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
+| [3220-odd-and-even-transactions](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3220-odd-and-even-transactions) |
 | [3475-dna-pattern-recognition](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3475-dna-pattern-recognition) |
 | [3497-analyze-subscription-conversion](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3497-analyze-subscription-conversion) |
 <!---LeetCode Topics End-->
