@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1927-sum-game](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/1927-sum-game) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/2375-construct-smallest-number-from-di-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3597-partition-string](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3597-partition-string) |
 | [3838-weighted-word-mapping](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3838-weighted-word-mapping) |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3955-valid-binary-strings-with-cost-limit) |
 ## Simulation
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1094-car-pooling](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/1094-car-pooling) |
 | [2295-replace-elements-in-an-array](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3597-partition-string](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3597-partition-string) |
 | [3838-weighted-word-mapping](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3838-weighted-word-mapping) |
 ## Sliding Window
 |  |
@@ -227,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2196-create-binary-tree-from-descriptions](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2295-replace-elements-in-an-array](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3483-unique-3-digit-even-numbers](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
+| [3597-partition-string](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3597-partition-string) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -338,4 +341,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3220-odd-and-even-transactions](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3220-odd-and-even-transactions) |
 | [3475-dna-pattern-recognition](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3475-dna-pattern-recognition) |
 | [3497-analyze-subscription-conversion](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3497-analyze-subscription-conversion) |
+## Trie
+|  |
+| ------- |
+| [3597-partition-string](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3597-partition-string) |
 <!---LeetCode Topics End-->
