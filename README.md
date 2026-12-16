@@ -165,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0538-convert-bst-to-greater-tree](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0538-convert-bst-to-greater-tree) |
 | [0654-maximum-binary-tree](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0654-maximum-binary-tree) |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0538-convert-bst-to-greater-tree](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0538-convert-bst-to-greater-tree) |
 | [0654-maximum-binary-tree](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0654-maximum-binary-tree) |
@@ -207,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0538-convert-bst-to-greater-tree](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0538-convert-bst-to-greater-tree) |
 | [0814-binary-tree-pruning](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0814-binary-tree-pruning) |
@@ -243,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [1267-count-servers-that-communicate](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/1267-count-servers-that-communicate) |
@@ -255,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0025-reverse-nodes-in-k-group) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0147-insertion-sort-list](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0147-insertion-sort-list) |
 | [0445-add-two-numbers-ii](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0445-add-two-numbers-ii) |
