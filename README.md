@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0006-zigzag-conversion) |
+| [0038-count-and-say](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0038-count-and-say) |
 | [0049-group-anagrams](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0049-group-anagrams) |
 | [0187-repeated-dna-sequences](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0187-repeated-dna-sequences) |
 | [0763-partition-labels](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0763-partition-labels) |
