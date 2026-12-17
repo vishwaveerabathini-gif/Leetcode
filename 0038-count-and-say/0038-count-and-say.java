@@ -3,7 +3,6 @@ class Solution {
     public void count(int n){
         if(n==1){
             sb.append(Integer.toString(n));
-            System.out.println("at n = "+n+" sb is ="+sb);
             return;
         }
         count(n-1);
@@ -21,9 +20,7 @@ class Solution {
                 count=1;
             }
         }
-        System.out.println("at n "+n+" then r is "+r);
         sb=r;
-        System.out.println(" at n = "+ n +" the sb is "+ sb);
     }
     public String countAndSay(int n) {
         sb=new StringBuilder();
