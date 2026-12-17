@@ -16,19 +16,18 @@ class Solution {
                 for(int i=0;i<x;i++){
                     sb.insert(0,map.get(1*z));
                 }
-            }else if(x>3 && x<=8){
-                if(x==4){
+            }else if(x==4){
                     sb.insert(0,map.get(5*z));
                     sb.insert(0,map.get(1*z));
-                }else if(x==5){
+            }else if(x==5){
                     sb.insert(0,map.get(5*z));
-                }else{
-                    for(int i=0;i<(x-5);i++){
-                        sb.insert(0,map.get(1*z));
-                    }
-                    sb.insert(0,map.get(5*z));
+            }else if(x>5 && x<=8){
+                for(int i=0;i<(x-5);i++){
+                    sb.insert(0,map.get(1*z));
                 }
-            }else{
+                sb.insert(0,map.get(5*z));
+            }
+            else{
                 sb.insert(0,map.get(10*z));
                 sb.insert(0,map.get(1*z));
             }
