@@ -14,10 +14,8 @@ class Solution {
                 }
             }
         }
-        System.out.println(map);
         int m=0;
         String ans="";
-        ArrayList<String> arr=new ArrayList<>();
         for(String x:map.keySet()){
             if(map.get(x)>m ||(map.get(x)==m && x.compareTo(ans)<0)){
                 m=Math.max(m,map.get(x));
