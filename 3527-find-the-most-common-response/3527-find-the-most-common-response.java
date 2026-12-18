@@ -1,8 +1,5 @@
 class Solution {
     public String findCommonResponse(List<List<String>> responses) {
-        if(responses.size()==0){
-            return "";
-        }
         HashMap<String,Integer> map=new HashMap<>();
         for(int i=0;i<responses.size();i++){
             HashSet<String> set=new HashSet<>();
