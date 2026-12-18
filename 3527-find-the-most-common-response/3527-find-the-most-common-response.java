@@ -14,18 +14,23 @@ class Solution {
                 }
             }
         }
+        System.out.println(map);
         int m=0;
+        String ans="";
         ArrayList<String> arr=new ArrayList<>();
-        for(int x:map.values()){
-            m=Math.max(m,x);
-        }
-        System.out.print(m);
         for(String x:map.keySet()){
-            if(map.get(x)==m){
-                arr.add(x);
+            if(map.get(x)>m ||(map.get(x)==m && x.compareTo(ans)<0)){
+                m=Math.max(m,map.get(x));
+                ans=x;
             }
         }
-        Collections.sort(arr);
-        return arr.get(0);
+        // System.out.print(m);
+        // for(String x:map.keySet()){
+        //     if(map.get(x)==m){
+        //         arr.add(x);
+        //     }
+        // }
+        // Collections.sort(arr);
+        return ans;
     }
 }
