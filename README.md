@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0063-unique-paths-ii) |
 | [0118-pascals-triangle](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0118-pascals-triangle) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [3857-minimum-cost-to-split-into-ones](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3857-minimum-cost-to-split-into-ones) |
 ## Math
 |  |
 | ------- |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0445-add-two-numbers-ii](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [1927-sum-game](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/1927-sum-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3857-minimum-cost-to-split-into-ones](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3857-minimum-cost-to-split-into-ones) |
 | [3875-construct-uniform-parity-array-i](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
