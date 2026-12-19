@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0187-repeated-dna-sequences](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0187-repeated-dna-sequences) |
 | [0763-partition-labels](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0763-partition-labels) |
 | [1021-remove-outermost-parentheses](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/1021-remove-outermost-parentheses) |
+| [1061-lexicographically-smallest-equivalent-string](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/1061-lexicographically-smallest-equivalent-string) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1418-display-table-of-food-orders-in-a-restaurant](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/1418-display-table-of-food-orders-in-a-restaurant) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -362,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [1061-lexicographically-smallest-equivalent-string](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/1061-lexicographically-smallest-equivalent-string) |
 | [1267-count-servers-that-communicate](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/1267-count-servers-that-communicate) |
 ## Counting
 |  |
