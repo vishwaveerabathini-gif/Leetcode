@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0012-integer-to-roman) |
 | [0062-unique-paths](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0062-unique-paths) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0319-bulb-switcher](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0319-bulb-switcher) |
 | [0445-add-two-numbers-ii](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [1927-sum-game](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/1927-sum-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -384,4 +385,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3597-partition-string](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/3597-partition-string) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/vishwaveerabathini-gif/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
